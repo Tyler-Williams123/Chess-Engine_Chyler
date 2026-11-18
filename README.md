@@ -26,10 +26,9 @@ This engine supports a limited set of UCI commands:
 - uci
 - position -- supports startpos and FEN strings
 - eval
-- go -- currently only supports depth
+- go -- currently only supports depth and Time based(in milliseconds)
 
 Future improvements:
-- Time based search
 - Improved evaluation function
 - Further search optimizations
 - Readability refactoring
