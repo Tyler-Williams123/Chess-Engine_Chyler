@@ -1,8 +1,11 @@
-A chess engine written from scratch in c
+# Chyler
 
-This project was built to help learn c, search algorithms, and performance-oriented programming.
+A chess engine written from scratch in C.
 
-Features:
+This project was built to help learn C, search algorithms, and performance-oriented programming.
+
+## Features
+
 - Legal move generation
 - Make / unmake moves
 - Perft testing
@@ -14,24 +17,53 @@ Features:
 - Zobrist hashing
 - Incremental evaluation updates
 
-Building:
-This project is written in C and can be compiled with a C compiler
+## Building
+
+Chyler is written in C and can be compiled with a C compiler such as GCC:
+
+```bash
 gcc *.c -o chess
+```
 
-Running:
-This engine supports a limited set of UCI commands:
-- isready
-- ucinewgame
-- quit
-- uci
-- position -- supports startpos and FEN strings
-- eval
-- go -- currently only supports depth and Time based(in milliseconds)
+## Running
 
-Future improvements:
+Start the engine and type commands at the prompt:
+
+```bash
+./chess
+```
+
+### Supported UCI Commands
+
+The engine supports a limited set of UCI commands, plus a custom `eval` command.
+
+| Command | Description |
+| --- | --- |
+| `uci` | Identify the engine |
+| `isready` | Check that the engine is ready |
+| `ucinewgame` | Reset the board for a new game |
+| `position startpos [moves ...]` | Set up the starting position, optionally followed by moves |
+| `position fen <FEN> [moves ...]` | Set up a position from a FEN string, optionally followed by moves |
+| `go depth <n>` | Search to a fixed depth (1 to 64) |
+| `go movetime <ms>` | Search for a fixed time in milliseconds |
+| `eval` | Print the evaluation of the current position, in whole pawns |
+| `quit` | Exit the engine |
+
+### Example
+
+```text
+position startpos moves e2e4 e7e5
+go depth 6
+```
+
+The engine replies with `bestmove <move>`.
+
+## Future Improvements
+
 - Improved evaluation function
 - Further search optimizations
 - Readability refactoring
 
-Credits:
-- Piece-square tabels taken from chess programing wiki Simplified evaluation function. https://www.chessprogramming.org/Simplified_Evaluation_Function
+## Credits
+
+- Piece-square tables taken from the Chess Programming Wiki's [Simplified Evaluation Function](https://www.chessprogramming.org/Simplified_Evaluation_Function).
