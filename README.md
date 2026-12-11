@@ -17,21 +17,21 @@ This project was built to help learn C, search algorithms, and performance-orien
 - Zobrist hashing
 - Incremental evaluation updates
 
-## Building
+## Download
 
-Chyler is written in C and can be compiled with a C compiler such as GCC:
-
-```bash
-gcc *.c -o chess
-```
+[**Download Chyler.exe**](https://github.com/Tyler-Williams123/Chess-Engine_Chyler/raw/main/Chyler.exe) (64-bit Windows)
 
 ## Running
 
-Start the engine and type commands at the prompt:
+Chyler is a command-line engine with no board of its own. Double-click `Chyler.exe`, or run it from a terminal, and type commands:
 
 ```bash
-./chess
+./Chyler.exe
 ```
+
+### Using a Chess GUI
+
+To play on a graphical board, add `Chyler.exe` as a UCI engine in a chess GUI. Set a **fixed time per move** or a **fixed depth**. Chyler does not yet support clock-based time controls (`wtime` / `btime`), so it will not move in those games.
 
 ### Supported UCI Commands
 
@@ -58,8 +58,19 @@ go depth 6
 
 The engine replies with `bestmove <move>`.
 
+## Building from Source
+
+Building currently requires Windows, with GCC and Make (for example through [MSYS2](https://www.msys2.org/)):
+
+```bash
+make
+```
+
+This creates `Chyler.exe`, optimized for the CPU of the computer that builds it.
+
 ## Future Improvements
 
+- Clock-based time management (`wtime` / `btime`)
 - Improved evaluation function
 - Further search optimizations
 - Readability refactoring
