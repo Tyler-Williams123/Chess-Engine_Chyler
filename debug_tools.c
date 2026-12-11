@@ -4,9 +4,9 @@
 
 #include "defs.h"
 #include "board.h"
-#include "moveGeneration.h"
+#include "move_generation.h"
 #include "search.h"
-#include "debugtools.h"
+#include "debug_tools.h"
 
 void generateFen(Board* b, char* FEN){
     smol count = 0;

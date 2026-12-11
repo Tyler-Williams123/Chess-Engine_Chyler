@@ -2,7 +2,7 @@
 
 #include "defs.h"
 #include "board.h"
-#include "moveGeneration.h"
+#include "move_generation.h"
 
 u64 knightTargets(smol sq){
     u64 notA = ~0x0101010101010101ULL;

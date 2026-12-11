@@ -6,16 +6,15 @@
 
 #include "defs.h"
 #include "board.h"
-#include "moveGeneration.h"
+#include "move_generation.h"
 #include "search.h"
-#include "debugtools.h"
 #include "Timer.h"
 
 #define MAX_SEARCH_DEPTH 64
 
 Board board;
 
-int main(){ // add options, pondering, and time, figure out why bestmove is always b1b2
+int main(){ // add options, pondering
     char line[4000];
     initBoard(&board);
 

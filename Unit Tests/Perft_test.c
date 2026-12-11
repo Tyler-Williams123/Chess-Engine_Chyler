@@ -6,9 +6,9 @@
 
 #include "defs.h"
 #include "board.h"
-#include "moveGeneration.h"
+#include "move_generation.h"
 #include "search.h"
-// #include "debugtools.h" commented out because it was causing a compilation error in the unit test file
+// #include "debug_tools.h" commented out because it was causing a compilation error in the unit test file
 
 typedef struct{
     char* fen;
