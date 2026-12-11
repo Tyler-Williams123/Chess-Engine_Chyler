@@ -19,7 +19,7 @@ This project was built to help learn C, search algorithms, and performance-orien
 
 ## Download
 
-[**Download Chyler.exe**](https://github.com/Tyler-Williams123/Chess-Engine_Chyler/raw/main/Chyler.exe) (64-bit Windows)
+[**Download Chyler.exe**](https://github.com/Tyler-Williams123/Chess-Engine_Chyler/releases/latest/download/Chyler.exe) (64-bit Windows), or see [all releases](https://github.com/Tyler-Williams123/Chess-Engine_Chyler/releases).
 
 ## Running
 
@@ -66,7 +66,7 @@ Building currently requires Windows, with GCC and Make (for example through [MSY
 make
 ```
 
-This creates `Chyler.exe`, optimized for the CPU of the computer that builds it.
+This creates `Chyler.exe`, which runs on any 64-bit x86 CPU.
 
 ## Future Improvements
 
